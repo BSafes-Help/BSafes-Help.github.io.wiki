@@ -256,19 +256,19 @@ For that reason, this publication is a good resource for anyone seeking a better
 
 This publication is organized as follows:
 
-    - Chapter 1 describes the purpose, target audience, important terms, the legal foundation for information security, and a list of NIST publications related to information security and information risk management.
-    - Chapter 2 lists eight major elements regarding information security.
-    - Chapter 3 outlines several roles, supporting roles, and the respective responsibilities attributed to those roles on providing information security to the organization.
-    - Chapter 4 introduces threats and vulnerabilities, distinguishes the difference between the two, and provides examples of different threat sources and events.
-    - Chapter 5 discusses information security policy and the differences between Program Policy, Issue-Specific Policy, and System-Specific Policy.
-    - Chapter 6 considers how to manage risk and briefly describes the six steps of the NIST Risk Management Framework (RMF).
-    - Chapter 7 focuses on information assurance and what measures can be taken to protect information and systems.
-    - Chapter 8 introduces system support and operations, which collectively function to run a system.
-    - Chapter 9 provides a brief overview of cryptography as well as several NIST 800-series Publications that contain additional, more detailed information on specific cryptographic technologies.
-    - Chapter 10 introduces the 20 information security and privacy control families.
-    - Appendix A provides a list of References.
-    - Appendix B provides a Glossary of terms used throughout the document.
-    - Appendix C provides a list of Acronyms and Abbreviations used throughout the document.
+* Chapter 1 describes the purpose, target audience, important terms, the legal foundation for information security, and a list of NIST publications related to information security and information risk management.
+* Chapter 2 lists eight major elements regarding information security.
+* Chapter 3 outlines several roles, supporting roles, and the respective responsibilities attributed to those roles on providing information security to the organization.
+* Chapter 4 introduces threats and vulnerabilities, distinguishes the difference between the two, and provides examples of different threat sources and events.
+* Chapter 5 discusses information security policy and the differences between Program Policy, Issue-Specific Policy, and System-Specific Policy.
+* Chapter 6 considers how to manage risk and briefly describes the six steps of the NIST Risk Management Framework (RMF).
+* Chapter 7 focuses on information assurance and what measures can be taken to protect information and systems.
+* Chapter 8 introduces system support and operations, which collectively function to run a system.
+* Chapter 9 provides a brief overview of cryptography as well as several NIST 800-series Publications that contain additional, more detailed information on specific cryptographic technologies.
+* Chapter 10 introduces the 20 information security and privacy control families.
+* Appendix A provides a list of References.
+* Appendix B provides a Glossary of terms used throughout the document.
+* Appendix C provides a list of Acronyms and Abbreviations used throughout the document.
 
 #### 1.4 Important Terminology
 
