@@ -101,95 +101,38 @@ All comments are subject to release under the Freedom of Information Act (FOIA).
 ```
 
 ```
-ii
-```
-This publication is available free of charge from: http
-
-s://doi.org/10.6028/
-
-NIST.SP.
-
-- 12r
-
-```
 Reports on Computer Systems Technology
 ```
 ```
-The Information Technology Laboratory (ITL) at the National Institute of Standards and
-Technology (NIST) promotes the U.S. economy and public welfare by providing technical
-leadership for the Nation’s measurement and standards infrastructure. ITL develops tests, test
-methods, reference data, proof of concept implementations, and technical analyses to advance the
-development and productive use of information technology. ITL’s responsibilities include the
-development of management, administrative, technical, and physical standards and guidelines for
-the cost-effective security and privacy of other than national security-related information in federal
-systems. The Special Publication 800-series reports on ITL’s research, guidelines, and outreach
-efforts in systems security as well as its collaborative activities with industry, government, and
-academic organizations.
+The Information Technology Laboratory (ITL) at the National Institute of Standards and Technology (NIST) promotes the U.S. economy and public welfare by providing technical leadership for the Nation’s measurement and standards infrastructure. ITL develops tests, test methods, reference data, proof of concept implementations, and technical analyses to advance the development and productive use of information technology. ITL’s responsibilities include the
+development of management, administrative, technical, and physical standards and guidelines for the cost-effective security and privacy of other than national security-related information in federal systems. The Special Publication 800-series reports on ITL’s research, guidelines, and outreach
+efforts in systems security as well as its collaborative activities with industry, government, and academic organizations.
 ```
 ```
 Abstract
 ```
 ```
-Organizations rely heavily on the use of information technology (IT) products and services to run
-their day-to-day activities. Ensuring the security of these products and services is of the utmost
-importance for the success of the organization. This publication introduces the information
-security principles that organizations may leverage to understand the information security needs
+Organizations rely heavily on the use of information technology (IT) products and services to run their day-to-day activities. Ensuring the security of these products and services is of the utmost importance for the success of the organization. This publication introduces the information security principles that organizations may leverage to understand the information security needs
 of their respective systems.
 ```
 ```
 Keywords
 ```
 ```
-assurance; computer security; information security; introduction; risk management; security
-controls; security requirements
+assurance; computer security; information security; introduction; risk management; security controls; security requirements
 ```
 
-```
-iii
-```
-This publication is available free of charge from: http
-
-s://doi.org/10.6028/
-
-NIST.SP.
-
-- 12r
 
 ```
 Acknowledgements
 ```
 ```
-The authors would like to thank everyone who took the time to review and make comments on
-the draft of this publication, specifically Celia Paulsen, Ned Goren, Isabel Van Wyk, and Rathini
-Vijayaverl of the National Institute of Standards and Technology (NIST). The authors would also
-like to acknowledge the original authors, Barbara Guttman and Edward A. Roback, as well as all
-those individuals who contributed to the original version of this publication.
+The authors would like to thank everyone who took the time to review and make comments on the draft of this publication, specifically Celia Paulsen, Ned Goren, Isabel Van Wyk, and Rathini Vijayaverl of the National Institute of Standards and Technology (NIST). The authors would also like to acknowledge the original authors, Barbara Guttman and Edward A. Roback, as well as all those individuals who contributed to the original version of this publication.
 ```
 
-## iv
+## Table of Contents
 
-This publication is available free of charge from: http
-
-
-```
-v
-```
-This publication is available free of charge from: http
-
-
-```
-vi
-```
-This publication is available free of charge from: http
-
-
-vii
-
-This publication is available free of charge from: http
-
-- NIST.SP. s://doi.org/10.6028/
-- - 12r
-   - 1 Introduction Table of Contents
+   - 1 Introduction 
       - 1.1 Purpose
       - 1.2 Intended Audience
       - 1.3 Organization
@@ -199,15 +142,15 @@ This publication is available free of charge from: http
    - 2 Elements of Information Security
       - 2.1 Information security supports the mission of the organization
       - 2.2 Information security is an integral element of sound management
-      - with risk 2.3 Information security protections are implemented so as to be commensurate
+      - 2.3 Information security protections are implemented so as to be commensurate with risk 
       - 2.4 Information security roles and responsibilities are made explicit
-      - organization 2.5 Information security responsibilities for system owners go beyond their own
+      - 2.5 Information security responsibilities for system owners go beyond their own organization 
       - 2.6 Information security requires a comprehensive and integrated approach
          - 2.6.1 Interdependencies of security controls
          - 2.6.2 Other interdependencies
       - 2.7 Information security is assessed and monitored regularly
       - 2.8 Information security is constrained by societal and cultural factors
-   - 3 Roles and Responsibilities..................................................................................
+   - 3 Roles and Responsibilities
       - 3.1 Risk Executive Function (Senior Management)
       - 3.2 Chief Executive Officer (CEO)
       - 3.3 Chief Information Officer (CIO)
@@ -219,8 +162,6 @@ This publication is available free of charge from: http
       - 3.9 Common Control Provider
       - 3.10 System Owner
       - 3.11 System Security Officer (SSO)
-- NIST.SP. s://doi.org/10.6028/
-- - 12r
       - 3.12 Information Security Architect
       - 3.13 System Security Engineer (SSE)
       - 3.14 Security Control Assessor
@@ -253,8 +194,6 @@ This publication is available free of charge from: http
    - 6 Information Security Risk Management
       - 6.1 Categorize
       - 6.2 Select
-- NIST.SP. s://doi.org/10.6028/
-- - 12r
       - 6.3 Implement
       - 6.4 Assess
       - 6.5 Authorize
@@ -282,13 +221,11 @@ This publication is available free of charge from: http
       - 8.7 Maintenance
       - 8.8 Interdependencies
       - 8.9 Cost Considerations
-   - 9 Cryptography........................................................................................................
+   - 9 Cryptography
       - 9.1 Uses of Cryptography
          - 9.1.1 Data Encryption
          - 9.1.2 Integrity
          - 9.1.3 Electronic Signatures
-- NIST.SP. s://doi.org/10.6028/
-- - 12r
          - 9.1.4 User Authentication
       - 9.2 Implementation Issues
          - 9.2.1 Selecting Design and Implementation Standards
@@ -321,48 +258,16 @@ This publication is available free of charge from: http
       - 10.17 Risk Assessment (RA)
       - 10.18 System and Services Acquisition (SA)
       - 10.19 System and Communications Protection (SC)
+      - 10.20 System and Information Integrity (SI) 
 
+## List of Appendices
+Appendix A -- References 
+Appendix B -- Glossary 
+Appendix C -- Acronyms and Abbreviations 
 
-```
-viii
-```
-This publication is available free of charge from: http
+## List of Figures
 
-s://doi.org/10.6028/
-
-NIST.SP.
-
-## - 12r
-
-## - 12r
-
-## - 12r
-
-## - 12r
-
-```
-10.20 System and Information Integrity (SI) .......................................................... 70
-```
-```
-List of Appendices
-References .......................................................................................... 71
-Glossary .............................................................................................. 76
-Acronyms and Abbreviations ............................................................ 88
-```
-```
-List of Figures
-```
-```
-Figure 1 - Risk Management Framework (RMF) Overview ........................................... 36
-```
-
-This publication is available free of charge from: http
-
-s://doi.org/10.6028/
-
-NIST.SP.
-
-- 12r
+Figure 1 - Risk Management Framework (RMF) Overview 
 
 ```
 1 Introduction
