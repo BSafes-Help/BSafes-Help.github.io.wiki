@@ -959,143 +959,50 @@ passwords.
 ##### 7.3.3 Monitoring Methods and Tools
 
 Security monitoring is an ongoing activity that seeks out vulnerabilities and security problems. Many of the methods are similar to those used for audits but are done more regularly or, for some automated tools, in real time.
-```
-```
+
 7.3.3.1 Review of System Logs
-A periodic review or use of automated tools to analyze system-generated logs can detect security
-problems, including attempts to exceed access authority or gain system access during unusual
+A periodic review or use of automated tools to analyze system-generated logs can detect security problems, including attempts to exceed access authority or gain system access during unusual
 hours (see section 10.15).
-```
-```
+
 7.3.3.2 Automated Tools
 Several types of automated tools monitor a system for security problems. Some examples follow:
-```
-- Malicious code scanners are a popular means of checking for malicious code infections.
-    These programs test for the presence of malicious code in executable program files;
-- Checksum functions generate a mathematical value used to detect changes in the data
-    based on the contents of a file. When the integrity of the file is being verified, the
-    checksum is generated on the current file and compared with the previously generated
-    value. If the two values are equal, the integrity of the file is verified. Running a checksum
-    on programs can detect malicious code, accidental changes to files, and other changes to
-    files. However, they may be subject to covert replacement by a system intruder. A digital
-    signature, which guards against more than just accidental changes to files and are vastly
-    superior to a checksum, can also be used to verify the integrity of a file;
-- Password strength checkers test passwords against a dictionary (either a "regular"
-    dictionary or a specialized one with easy-to-guess passwords, or both) and also check if
-    passwords are common permutations of the user ID. Examples of special dictionary
+* Malicious code scanners are a popular means of checking for malicious code infections. These programs test for the presence of malicious code in executable program files;
+* Checksum functions generate a mathematical value used to detect changes in the data based on the contents of a file. When the integrity of the file is being verified, the checksum is generated on the current file and compared with the previously generated value. If the two values are equal, the integrity of the file is verified. Running a checksum on programs can detect malicious code, accidental changes to files, and other changes to files. However, they may be subject to covert replacement by a system intruder. A digital signature, which guards against more than just accidental changes to files and are vastly superior to a checksum, can also be used to verify the integrity of a file;
+* Password strength checkers test passwords against a dictionary (either a "regular" dictionary or a specialized one with easy-to-guess passwords, or both) and also check if passwords are common permutations of the user ID. Examples of special dictionary entries could be the names of regional sports teams and stars. Common permutations could be the user ID spelled backwards or the addition of numbers or special characters after common passwords;
+* Integrity verification programs can be used by applications to look for evidence of data tampering, errors, and omissions. Techniques include consistency and reasonableness checks and validation during data entry and processing. These techniques can check data elements—as input or as processed—against expected values or ranges of values; analyze transactions for proper flow, sequencing, and authorization; or examine data elements for expected relationships. Integrity verification programs comprise a crucial set of processes meant to assure individuals that inappropriate actions, whether accidental or intentional, will be caught. Many integrity verification programs rely on logging individual user activities;
+* Host-based intrusion detection systems analyze the system audit trail for activity that could represent unauthorized activity, particularly logons, connections, operating systems calls, and various command parameters. Intrusion detection is covered in sections 10.1 and 10.3; and
+* System performance monitoring analyzes system performance logs in real time to look for availability problems, including active attacks, system and network slowdowns, and crashes.
 
-
-This publication is available free of charge from: http
-
-s://doi.org/10.6028/
-
-NIST.SP.800
-
-- 12r1
-
-```
-entries could be the names of regional sports teams and stars. Common permutations
-could be the user ID spelled backwards or the addition of numbers or special characters
-after common passwords;
-```
-- Integrity verification programs can be used by applications to look for evidence of data
-    tampering, errors, and omissions. Techniques include consistency and reasonableness
-    checks and validation during data entry and processing. These techniques can check data
-    elements—as input or as processed—against expected values or ranges of values; analyze
-    transactions for proper flow, sequencing, and authorization; or examine data elements for
-    expected relationships. Integrity verification programs comprise a crucial set of processes
-    meant to assure individuals that inappropriate actions, whether accidental or intentional,
-    will be caught. Many integrity verification programs rely on logging individual user
-    activities;
-- Host-based intrusion detection systems analyze the system audit trail for activity that
-    could represent unauthorized activity, particularly logons, connections, operating systems
-    calls, and various command parameters. Intrusion detection is covered in sections 10.1
-    and 10.3; and
-- System performance monitoring analyzes system performance logs in real time to look
-    for availability problems, including active attacks, system and network slowdowns, and
-    crashes.
-
-```
 7.3.3.3 Configuration Management
-Configuration management provides assurance that the system in operation has been configured
-to organizational needs and standards, that any changes to be made are reviewed for security
-implications, and that such changes have been approved by management prior to
-implementation. Configuration management can be used to help ensure that changes take place
-in an identifiable and controlled environment and that they do not unintentionally harm any of
-the system's properties, including its security. Some organizations, particularly those with very
-large systems (e.g., the Federal Government), use a configuration control board for configuration
-management. When such a board exists, it is crucial for an information security expert to
-participate.
+Configuration management provides assurance that the system in operation has been configured to organizational needs and standards, that any changes to be made are reviewed for security implications, and that such changes have been approved by management prior to implementation. Configuration management can be used to help ensure that changes take place in an identifiable and controlled environment and that they do not unintentionally harm any of the system's properties, including its security. Some organizations, particularly those with very large systems (e.g., the Federal Government), use a configuration control board for configuration management. When such a board exists, it is crucial for an information security expert to participate.
+
 Changes to the system can have security implications. Such changes may introduce or mitigate
 vulnerabilities and may require updating the contingency plan, risk analysis, or authorization.
 For more details on configuration management, see section 10.5.
-```
-```
+
 7.3.3.4 Trade Literature/Publications/Electronic News
-In addition to monitoring the system, it is useful to monitor external sources for information.
-Such sources as trade literature, both printed and electronic, have information about security
-vulnerabilities, patches, and other areas that impact security. The Forum of Incident Response
-Teams (FIRST) has an electronic mailing list that receives information on threats, vulnerabilities,
-and patches. The National Vulnerability Database (NVD) is a repository of standards-based
-vulnerability management data represented using the Security Content Automation
-```
-
-This publication is available free of charge from: http
-
-s://doi.org/10.6028/
-
-NIST.SP.800
-
-- 12r1
-
-```
-Protocol (SCAP). This data enables automation of vulnerability management, security
+In addition to monitoring the system, it is useful to monitor external sources for information. Such sources as trade literature, both printed and electronic, have information about security
+vulnerabilities, patches, and other areas that impact security. The Forum of Incident Response Teams (FIRST) has an electronic mailing list that receives information on threats, vulnerabilities, and patches. The National Vulnerability Database (NVD) is a repository of standards-based vulnerability management data represented using the Security Content Automation Protocol (SCAP). This data enables automation of vulnerability management, security
 measurement, and compliance. NVD includes databases of security checklists, security-related
 software flaws, misconfigurations, product names, and impact metrics. The United States
 Computer Emergency Readiness Team (US-CERT), a DHS component, responds to major
-incidents, analyzes threats, and exchanges critical cybersecurity information with trusted partners
-around the world. Also, Information Sharing and Analysis Centers (ISACs) communicate critical
-sector-specific information about physical, cyber threats, and mitigation in order to maintain
-sector-wide situational awareness.
-```
+incidents, analyzes threats, and exchanges critical cybersecurity information with trusted partners around the world. Also, Information Sharing and Analysis Centers (ISACs) communicate critical sector-specific information about physical, cyber threats, and mitigation in order to maintain sector-wide situational awareness.
+
 #### 7.4 Interdependencies
 
-```
-Assurance is an issue for every control and safeguard discussed in this publication. One
-important point to reemphasize here is that assurance is not only for technical controls, but for
-operational controls as well. Although this chapter focused on systems assurance, it is also
-important to have assurance that management controls are working properly. Are user IDs and
-access privileges kept up to date? Has the contingency plan been tested? Can the audit trail be
-tampered with? Is the security program effective? Are policies understood and followed? As
-noted in the introduction to this chapter, the need for assurance is more widespread than
-individuals often realize.
+Assurance is an issue for every control and safeguard discussed in this publication. One important point to reemphasize here is that assurance is not only for technical controls, but for operational controls as well. Although this chapter focused on systems assurance, it is also important to have assurance that management controls are working properly. Are user IDs and access privileges kept up to date? Has the contingency plan been tested? Can the audit trail be tampered with? Is the security program effective? Are policies understood and followed? As noted in the introduction to this chapter, the need for assurance is more widespread than individuals often realize.
+
 Assurance is closely linked to planning for security in the system life cycle. Systems can be
 designed to facilitate various kinds of testing against specified security requirements. By
 planning for such testing early in the process, costs can be reduced. Some kinds of assurance
 cannot be obtained without proper planning.
-```
+
 #### 7.5 Cost Considerations
 
-```
-There are many methods of obtaining assurance that security features work as anticipated. Since
-assurance methods tend to be qualitative rather than quantitative, they will need to be evaluated.
-Assurance can also be quite expensive, especially if extensive testing is done. It is useful to
-evaluate the amount of assurance received for the cost to make a best-value decision. In general,
-personnel costs drive up the cost of assurance. Automated tools are generally limited to
-addressing specific problems, but they tend to be less expensive.
-```
-
-This publication is available free of charge from: http
-
-s://doi.org/10.6028/
-
-NIST.SP.800
-
-- 12r1
+There are many methods of obtaining assurance that security features work as anticipated. Since assurance methods tend to be qualitative rather than quantitative, they will need to be evaluated. Assurance can also be quite expensive, especially if extensive testing is done. It is useful to evaluate the amount of assurance received for the cost to make a best-value decision. In general, personnel costs drive up the cost of assurance. Automated tools are generally limited to addressing specific problems, but they tend to be less expensive.
 
 ### 8 Security Considerations in System Support and Operations
 
-```
 System support and operations refers to all aspects involved in running a system. This includes
 both system administration and tasks external to the system that support its operation (e.g.,
 maintaining documentation). It does not include system planning or design. The support and
