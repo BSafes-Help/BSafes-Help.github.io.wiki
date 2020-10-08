@@ -1,13 +1,13 @@
 ## Table of Contents
 
-* ### 1 Introduction
-      1.1 Purpose
-      1.2 Intended Audience
-      1.3 Organization
-      1.4 Important Terminology
-      1.5 Legal Foundation for Federal Information Security Programs
-      1.6 Related NIST Publications
-### 2 Elements of Information Security
+  - 1 Introduction
+      - 1.1 Purpose
+      - 1.2 Intended Audience
+      - 1.3 Organization
+      - 1.4 Important Terminology
+      - 1.5 Legal Foundation for Federal Information Security Programs
+      - 1.6 Related NIST Publications
+  - 2 Elements of Information Security
       - 2.1 Information security supports the mission of the organization
       - 2.2 Information security is an integral element of sound management
       - 2.3 Information security protections are implemented so as to be commensurate with risk
