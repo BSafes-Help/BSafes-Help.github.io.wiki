@@ -5,33 +5,16 @@
 # An Introduction to Information Security
 
 ```
-Michael Nieles
-Kelley Dempsey
-Victoria Yan Pillitteri
-```
-```
-This publication is available free of charge from:
-https://doi.org/10.6028/NIST.SP.800-12r
-```
-COMPUTER   SECURITY
-
-
-## NIST Special Publication 800-12
-
-## Revision 1
-
-# An Introduction to Information Security
-
-
-Michael Nieles
-Kelley Dempsey
-Victoria Yan Pillitteri
-Computer Security Division
-Information Technology Laboratory
+Michael Nieles 
+Kelley Dempsey 
+Victoria Yan Pillitteri 
+Computer Security Division 
+Information Technology Laboratory 
 
 
 This publication is available free of charge from:
-https://doi.org/10.6028/NIST.SP.800-12r
+https://doi.org/10.6028/NIST.SP.800-12r1
+
 
 June 2017
 
@@ -43,9 +26,9 @@ Wilbur L. Ross, Jr., Secretary
 National Institute of Standards and Technology
 Kent Rochford, Acting NIST Director and Under Secretary of Commerce for Standards and Technology
 
+```
 
-
-Authority
+### Authority
 
 This publication has been developed by NIST in accordance with its statutory responsibilities under the Federal Information Security Modernization Act (FISMA) of 2014, 44 U.S.C. § 35 51 et seq., Public Law (P.L.) 113-283. NIST is responsible for developing information security standards and guidelines, including minimum requirements for federal systems, but such standards and guidelines shall not apply to national security systems without the express approval of appropriate federal officials exercising policy authority over such systems. This guideline is consistent with the requirements of the Office of Management and Budget (OMB) Circular A-130.
 
@@ -58,7 +41,7 @@ CODEN: NSPUE
 
 
 This publication is available free of charge from:
-https://doi.org/10.6028/NIST.SP.800-12r
+https://doi.org/10.6028/NIST.SP.800-12r1
 
 `Certain commercial entities, equipment, or materials may be identified in this document in order to describe an experimental procedure or concept adequately. Such identification is not intended to imply recommendation or endorsement by NIST, nor is it intended to imply that the entities, materials, or equipment are necessarily the best available for the purpose.`
 
@@ -68,7 +51,7 @@ https://doi.org/10.6028/NIST.SP.800-12r
 `[http://csrc.nist.gov/publications.](http://csrc.nist.gov/publications.)`
 
 
-Comments on this publication may be submitted to:
+**Comments on this publication may be submitted to:**
 
 National Institute of Standards and Technology
 Attn: Computer Security Division, Information Technology Laboratory
@@ -77,19 +60,19 @@ Email: sec-cert@nist.gov
 
 All comments are subject to release under the Freedom of Information Act (FOIA).
 
-Reports on Computer Systems Technology
+### Reports on Computer Systems Technology
 
 The Information Technology Laboratory (ITL) at the National Institute of Standards and Technology (NIST) promotes the U.S. economy and public welfare by providing technical leadership for the Nation’s measurement and standards infrastructure. ITL develops tests, test methods, reference data, proof of concept implementations, and technical analyses to advance the development and productive use of information technology. ITL’s responsibilities include the development of management, administrative, technical, and physical standards and guidelines for the cost-effective security and privacy of other than national security-related information in federal systems. The Special Publication 800-series reports on ITL’s research, guidelines, and outreach efforts in systems security as well as its collaborative activities with industry, government, and academic organizations.
 
-Abstract
+### Abstract
 
 Organizations rely heavily on the use of information technology (IT) products and services to run their day to-day activities. Ensuring the security of these products and services is of the utmost importance for the success of the organization. This publication introduces the information security principles that organizations may leverage to understand the information security needs of their respective systems.
 
-Keywords
+### Keywords
 
 assurance; computer security; information security; introduction; risk management; security controls; security requirements
 
-Acknowledgements
+### Acknowledgements
 
 The authors would like to thank everyone who took the time to review and make comments on the draft of this publication, specifically Celia Paulsen, Ned Goren, Isabel Van Wyk, and Rathini Vijayaverl of the National Institute of Standards and Technology (NIST). The authors would also like to acknowledge the original authors, Barbara Guttman and Edward A. Roback, as well as all those individuals who contributed to the original version of this publication.
 
