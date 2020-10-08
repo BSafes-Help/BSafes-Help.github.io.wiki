@@ -79,7 +79,7 @@ The authors would like to thank everyone who took the time to review and make co
 
 ## Table of Contents
 
-  - 1 Introduction
+###   - 1 Introduction
       - 1.1 Purpose
       - 1.2 Intended Audience
       - 1.3 Organization
