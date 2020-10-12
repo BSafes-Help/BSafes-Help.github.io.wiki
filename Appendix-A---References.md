@@ -1,6 +1,6 @@
 Appendix A - References
 [CSA of 1987] Computer Security Act of 1987, Public Law 100-235, 101 Stat 1724
-https://www.gpo.gov/fdsys/pkg/STATUTE-101/pdf/STATUTE-101-Pg1724.pdf
+[https://www.gpo.gov/fdsys/pkg/STATUTE-101/pdf/STATUTE-101-Pg1724.pdf](https://www.gpo.gov/fdsys/pkg/STATUTE-101/pdf/STATUTE-101-Pg1724.pdf)
 
 [E-Gov Act] E-Government Act of 2002, Public Law 107 - 347, 116 Stat 2899.
 http://www.gpo.gov/fdsys/pkg/PLAW-107publ347/pdf/PLAW-107publ347.pdf
