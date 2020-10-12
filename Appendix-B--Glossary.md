@@ -3,7 +3,6 @@
 |             |             |
 | ----------- | ----------- |
 | Access Control | The process of granting or denying specific requests to: 1) obtain and use information and related information processing services; and 2) enter specific physical facilities (e.g., federal buildings, military establishments, border crossing entrances). 
-
 SOURCE: FIPS 201-2 |
 
 ```
