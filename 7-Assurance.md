@@ -149,7 +149,7 @@ Several types of automated tools monitor a system for security problems. Some ex
 
 * System performance monitoring analyzes system performance logs in real time to look for availability problems, including active attacks, system and network slowdowns, and crashes.
 
-7.3.3.3 Configuration Management
+#### 7.3.3.3 Configuration Management
 Configuration management provides assurance that the system in operation has been configured to organizational needs and standards, that any changes to be made are reviewed for security implications, and that such changes have been approved by management prior to implementation. Configuration management can be used to help ensure that changes take place in an identifiable and controlled environment and that they do not unintentionally harm any of the system's properties, including its security. Some organizations, particularly those with very large systems (e.g., the Federal Government), use a configuration control board for configuration management. When such a board exists, it is crucial for an information security expert to participate.
 
 Changes to the system can have security implications. Such changes may introduce or mitigate
