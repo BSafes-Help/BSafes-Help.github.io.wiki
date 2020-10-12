@@ -2,11 +2,10 @@
 
 |             |             |
 | ----------- | ----------- |
-| Access Control | The process of granting or denying specific requests to: 1) obtain and use information and related information processing services; and 2) enter specific physical facilities (e.g., federal buildings, military establishments, border crossing entrances). |
-```
-```
-SOURCE: FIPS 201-2
-```
+| Access Control | The process of granting or denying specific requests to: 1) obtain and use information and related information processing services; and 2) enter specific physical facilities (e.g., federal buildings, military establishments, border crossing entrances). 
+
+SOURCE: FIPS 201-2 |
+
 ```
 Accountability The security goal that generates the requirement for actions of an
 entity to be traced uniquely to that entity. This supports non-
