@@ -1,6 +1,5 @@
 # Appendix B - Glossary
-| Syntax      | Description |
-| ----------- | ----------- |
+
 | Header      | Title       |
 | Paragraph   | Text        |
 
