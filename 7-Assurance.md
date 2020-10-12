@@ -126,7 +126,7 @@ Care needs to be taken to ensure that deviations from the baseline are based on 
 Penetration testing can use many methods to attempt a system break-in. In addition to using active automated tools as described above, penetration testing can be done "manually." The most useful type of penetration testing involves the use of methods that might be used against the system. For hosts on the Internet, this would certainly include automated tools. For many systems, lax procedures or a lack of internal controls on applications are common vulnerabilities that penetration testing can target. Another method is social engineering, which involves deceiving users or administrators into divulging information about systems, including their
 passwords.
 
-##### 7.3.3 Monitoring Methods and Tools
+### 7.3.3 Monitoring Methods and Tools
 
 Security monitoring is an ongoing activity that seeks out vulnerabilities and security problems. Many of the methods are similar to those used for audits but are done more regularly or, for some automated tools, in real time.
 
