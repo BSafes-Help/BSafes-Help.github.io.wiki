@@ -1,22 +1,22 @@
-1 Introduction
+# 1 Introduction
 
-#### 1.1 Purpose
+## 1.1 Purpose
 
 This publication serves as a starting-point for those new to information security as well as those unfamiliar with NIST information security publications and guidelines. The intent of this special publication is to provide a high-level overview of information security principles by introducing related concepts and the security control families (as defined in NIST SP 800-53, Security and Privacy Controls for Federal Information Systems and Organizations) that organizations can leverage to effectively secure their systems(1) and information. To better understand the meaning and intent of the security control families described later, this publication begins by familiarizing the reader with various information security principles.
 
-(1) System is defined in SP 800-53 as any organized assembly of resources and procedures united and regulated by interaction or interdependence to accomplish a set of specific functions.
+`(1) System is defined in SP 800-53 as any organized assembly of resources and procedures united and regulated by interaction or interdependence to accomplish a set of specific functions.`
 
 After the introduction of these security principles, the publication provides detailed descriptions of multiple security control families as well as the benefits of each control family. The point is not to impose requirements on organizations, but to explore available techniques for applying a specific control family to an organization’s system and to explain the benefit(s) of employing the selected controls.
 
 Since this publication provides an introduction to information security, detailed steps as to how security controls are implemented or how to check for security control effectiveness are not included. Rather, separate publications that may provide more detailed information about a specific topic will be noted as a reference.
 
-#### 1.2 Intended Audience
+## 1.2 Intended Audience
 
 The target audience for this publication are those new to the information security principles and tenets needed to protect information and systems in a way that is commensurate with risk. This publication provides a basic foundation of concepts and ideas to any person tasked with or interested in understanding how to secure systems.
 
 For that reason, this publication is a good resource for anyone seeking a better understanding of information security basics or a high-level view on the topic. The tips and techniques described in this publication may be applied to any type of information or system in any type of organization. While there may be differences in the way federal organizations, academia, and the private sector process, store, and disseminate information within their respective systems, the basic principles of information security are applicable to all.
 
-#### 1.3 Organization
+## 1.3 Organization
 
 This publication is organized as follows:
 
@@ -34,7 +34,7 @@ This publication is organized as follows:
 * Appendix B provides a Glossary of terms used throughout the document.
 * Appendix C provides a list of Acronyms and Abbreviations used throughout the document.
 
-#### 1.4 Important Terminology
+## 1.4 Important Terminology
 
 The term Information System is defined by 44 U.S.C., Sec. 3502 as “a discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information.”
 
@@ -53,7 +53,7 @@ For this publication, the term system is used in lieu of the term information sy
 
 `(3) In this document, the terms security controls, safeguards, security protections, and security measures have been used interchangeably.`
 
-#### 1.5 Legal Foundation for Federal Information Security Programs
+## 1.5 Legal Foundation for Federal Information Security Programs
 
 Within the Federal Government, many laws and regulations mandate that federal organizations protect their systems, the information processed, stored, or transmitted by systems, and related technology resources (e.g., telecommunications). A sampling of these laws and regulations is listed below.
 
@@ -67,7 +67,7 @@ Within the Federal Government, many laws and regulations mandate that federal or
 
 This is not a comprehensive list of laws and regulations related to federal systems. There are more specific requirements imposed on federal agencies depending on the type of information they store, process, and disseminate. Additionally, some existing laws that affect non-government organizations were not included on this list. Examples of these laws include: the Health Insurance Portability and Accountability Act (HIPAA), which requires protection of the privacy and security of health information; and the Sarbanes-Oxley (SOX) Act, which requires protection for the public from accounting errors and fraudulent practices in financial systems. Federal managers are responsible for familiarizing themselves and complying with applicable legal requirements. However, laws and regulations do not typically provide detailed instructions for protecting information. Instead, they specify broad, flexible requirements such as restricting the availability of personal data to authorized users. This publication provides guidance on developing an effective, overall information security approach to meet applicable laws or policies.
 
-#### 1.6 Related NIST Publications
+## 1.6 Related NIST Publications
 
 When it comes to information security and risk management, there are a specific set of Federal Information Processing Standards (FIPS) and NIST Special Publications (SPs) that apply. They include:
 
