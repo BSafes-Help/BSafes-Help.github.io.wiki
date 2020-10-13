@@ -1,5 +1,6 @@
 # Acronyms and Abbreviations
 Selected acronyms and abbreviations used in this paper are defined below.
+
 |     |     |
 |:----|:----|
 | AC | Access Control |
